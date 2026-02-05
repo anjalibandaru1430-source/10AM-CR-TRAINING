@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML 4 vs HTML 5</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .container { max-width: 900px; margin: auto; }
+        .comparison { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 20px 0; }
+        .box { border: 1px solid #ccc; padding: 15px; background: #f9f9f9; }
+        h2 { color: #333; border-bottom: 2px solid #007bff; padding-bottom: 10px; }
+        code { background: #f0f0f0; padding: 2px 5px; border-radius: 3px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>HTML 4 vs HTML 5</h1>
+        
+        <div class="comparison">
+            <div class="box">
+                <h2>HTML 4</h2>
+                <p><strong>DOCTYPE:</strong></p>
+                <code>&lt;!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN"&gt;</code>
+                <p><strong>Video:</strong></p>
+                <code>&lt;object&gt; or &lt;embed&gt;</code>
+            </div>
+            <div class="box">
+                <h2>HTML 5</h2>
+                <p><strong>DOCTYPE:</strong></p>
+                <code>&lt;!DOCTYPE html&gt;</code>
+                <p><strong>Video:</strong></p>
+                <code>&lt;video&gt; tag</code>
+            </div>
+        </div>
+
+        <div class="comparison">
+            <div class="box">
+                <h2>HTML 4 - Example</h2>
+                <code>&lt;div id="header"&gt;&lt;/div&gt;</code>
+            </div>
+            <div class="box">
+                <h2>HTML 5 - Example</h2>
+                <code>&lt;header&gt;&lt;/header&gt;</code>
+            </div>
+        </div>
+
+        <h2>HTML 5 New Features</h2>
+        <ul>
+            <li><code>&lt;header&gt;</code>, <code>&lt;footer&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;section&gt;</code></li>
+            <li>Native <code>&lt;audio&gt;</code> and <code>&lt;video&gt;</code> support</li>
+            <li>Canvas for graphics: <code>&lt;canvas&gt;&lt;/canvas&gt;</code></li>
+            <li>New input types: email, date, color, range</li>
+            <li>Geolocation API</li>
+            <li>Local Storage</li>
+        </ul>
+
+        <h2>HTML 5 Video Example</h2>
+        <video width="300" controls>
+            <source src="sample-video.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+</body>
+</html>

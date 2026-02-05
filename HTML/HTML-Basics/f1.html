@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f6ff;
+        }
+
+        .form-container {
+            width: 400px;
+            margin: 60px auto;
+            padding: 25px;
+            background: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        textarea {
+            resize: none;
+            height: 80px;
+        }
+
+        .gender {
+            margin-top: 8px;
+        }
+
+        .gender input {
+            width: auto;
+        }
+
+        .buttons {
+            margin-top: 15px;
+            text-align: center;
+        }
+
+        input[type="submit"],
+        input[type="reset"] {
+            width: 120px;
+            padding: 8px;
+            margin: 5px;
+            border: none;
+            border-radius: 5px;
+            background: #4a6cff;
+            color: white;
+            cursor: pointer;
+        }
+
+        input[type="reset"] {
+            background: #ff4a4a;
+        }
+
+        input[type="submit"]:hover {
+            background: #344dff;
+        }
+
+        input[type="reset"]:hover {
+            background: #e63c3c;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="form-container">
+    <h2>Registration Form</h2>
+
+    <div style="display:none;">hidden text</div>
+
+    <form action="/reg">
+        <label>Email</label>
+        <input type="email" />
+
+        <label>Mobile No</label>
+        <input type="number" />
+
+        <label>DOB</label>
+        <input type="date" />
+
+        <label>Gender</label>
+        <div class="gender">
+            <input type="radio" name="xyz"/> Male
+            <input type="radio" name="xyz"/> Female
+        </div>
+
+        <label>State</label>
+        <select>
+            <option>Maharashtra</option>
+            <option>Gujarat</option>
+            <option>Rajasthan</option>
+        </select>
+
+        <label>Message</label>
+        <textarea></textarea>
+
+        <div class="buttons">
+            <input type="submit" value="Register"/>
+            <input type="reset" value="Clear"/>
+        </div>
+    </form>
+</div>
+
+</body>
+</html>
