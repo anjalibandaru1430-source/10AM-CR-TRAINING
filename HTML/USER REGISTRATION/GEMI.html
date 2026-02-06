@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Registration</title>
+</head>
+<body>
+
+    <h2>User Registration Form</h2>
+    
+    <form>
+        <table cellpadding="5">
+            <tr>
+                <td><label for="email">Email ID:</label></td>
+                <td><input type="email" id="email" name="email" required></td>
+            </tr>
+
+            <tr>
+                <td><label for="mobile">Mobile Number:</label></td>
+                <td><input type="tel" id="mobile" name="mobile" pattern="[0-9]{10}" required></td>
+            </tr>
+
+            <tr>
+                <td><label for="country">Country:</label></td>
+                <td>
+                    <select id="country" name="country">
+                        <option value="">--Select Country--</option>
+                        <option value="India">India</option>
+                        <option value="Srilanka">Srilanka</option>
+                        <option value="China">China</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td><label for="state">State:</label></td>
+                <td>
+                    <select id="state" name="state">
+                        <option value="">--Select State--</option>
+                        <option value="AP">AP</option>
+                        <option value="Telangana">Telangana</option>
+                        <option value="Karnataka">Karnataka</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td>
+                    <button type="button" onclick="alert('OTP Generated!')">
+                        GENERATE OTP
+                    </button>
+                </td>
+            </tr>
+        </table>
+    </form>
+
+</body>
+</html>
